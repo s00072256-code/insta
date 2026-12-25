@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: insta-shorts-bot
+    runtime: docker
+    plan: free          # video sekin tayyorlansa: standard
+    region: frankfurt
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: IG_ACCESS_TOKEN
+        sync: false
